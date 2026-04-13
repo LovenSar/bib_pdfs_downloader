@@ -1,0 +1,58 @@
+{
+  "name": "bib-pdf-download",
+  "description": "根据 BibTeX 文件智能下载参考文献 PDF（工作目录需含 bib_pdf_downloader.py）",
+  "base_dir": ".",
+  "script": "bib_pdf_downloader.py",
+
+  "parameters": [
+    {
+      "name": "bib",
+      "type": "string",
+      "description": "BibTeX 文件路径",
+      "default": "ref.bib"
+    },
+    {
+      "name": "dir",
+      "type": "string",
+      "description": "PDF 存储目录",
+      "default": "./pdfs"
+    },
+    {
+      "name": "max",
+      "type": "integer",
+      "description": "最大下载数量",
+      "default": 50
+    },
+    {
+      "name": "unused-only",
+      "type": "boolean",
+      "description": "只下载未被引用的参考文献",
+      "default": false
+    },
+    {
+      "name": "validate",
+      "type": "boolean",
+      "description": "验证 PDF 质量",
+      "default": false
+    },
+    {
+      "name": "report",
+      "type": "boolean",
+      "description": "生成报告",
+      "default": false
+    },
+    {
+      "name": "all",
+      "type": "boolean",
+      "description": "执行完整流程",
+      "default": false
+    }
+  ],
+
+  "examples": [
+    "/bib-pdf-download ref.bib -dir: ./pdfs",
+    "/bib-pdf-download ref.bib -unused-only",
+    "/bib-pdf-download ref.bib -validate -report",
+    "/bib-pdf-download ref.bib -all"
+  ]
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bib-pdf-downloader"
+version = "1.0.0"
+description = "从 BibTeX 解析元数据并尝试从 arXiv / Google Scholar / 镜像站点获取 PDF"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+  "requests>=2.28.0",
+]
+
+[project.optional-dependencies]
+arxiv = ["arxiv>=1.4.0"]
+scholar = ["scholarly>=1.7.0"]
+validate = ["PyPDF2>=3.0.0"]
+all = ["arxiv>=1.4.0", "scholarly>=1.7.0", "PyPDF2>=3.0.0"]
+
+[project.scripts]
+bib-pdf-downloader = "bib_pdf_downloader:main"
+
+[tool.setuptools]
+py-modules = ["bib_pdf_downloader"]

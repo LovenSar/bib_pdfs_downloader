@@ -1,0 +1,31 @@
+# 本地 / 压力测试
+stress_pdfs/
+stress_*.log
+
+# 运行产生的报告与结果（需要时可从仓库外保存）
+download_report.md
+download_results.json
+validation_report.md
+validation_results.json
+summary_report.md
+
+# 默认下载目录
+pdfs/
+
+# Python / 构建
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/

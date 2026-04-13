@@ -1,0 +1,18 @@
+{
+  "download_sources": ["arxiv", "google_scholar", "sci_hub"],
+  "max_retries": 3,
+  "retry_delay": 2,
+  "request_timeout": 30,
+  "min_file_size_kb": 10,
+  "title_match_threshold": 0.6,
+  "title_match_threshold_medium": 0.3,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "sci_hub_domains": [
+    "https://sci-hub.ren/",
+    "https://sci-hub.se/",
+    "https://sci-hub.st/"
+  ],
+  "arxiv_enabled": true,
+  "google_scholar_enabled": true,
+  "sci_hub_enabled": true
+}
